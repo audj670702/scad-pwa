@@ -1,2 +1,6 @@
 # scad-pwa
 App para SCaD
+
+## Recursos comunes SCaD
+
+Publicación de [Instalación PWA SYS v0.1.1](https://github.com/audj670702/scad-sys/tree/main/pwa/instalacion) en `shared/pwa/instalacion/v0.1.1/`. JS/CSS son artefactos públicos idénticos a la fuente canónica SYS; no modificar de manera independiente. Tutorial común existente: `tutorial-ios/iphone-install.mp4`. No se modifica el funcionamiento de la APP SCaD.
